@@ -159,5 +159,5 @@ Attached below is the JSON policy assigned to the IAM user `cloudlaunch-mysite-u
 ## 👤 Author
 
 - **Ugochukwu Ebere Victoria**
-- Cloud Engineering Student
-- Altschool Africa (Tinyuka 2024)
+- [GitHub](https://github.com/Vickie17)
+- Cloud Engineering Student @ Altschool Africa (Tinyuka 2024)
