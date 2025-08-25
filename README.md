@@ -1,6 +1,6 @@
 # ☁️ CloudLaunch — AWS Infrastructure Assessment
 
-Welcome to the **CloudLaunch** project — a lightweight AWS-based infrastructure setup created by **Ugochukwu Ebere Victoria**, as part of the **AltSchool of Engineering - Third Semester Cloud Assessment**.
+**CloudLaunch** project — a lightweight AWS-based infrastructure setup created by **Ugochukwu Ebere Victoria**, as part of the **AltSchool of Engineering - Third Semester Cloud Assessment**.
 
 This project demonstrates fundamental AWS concepts including:
 - Hosting static websites using **Amazon S3**
